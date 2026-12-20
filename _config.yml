@@ -18,7 +18,7 @@ author:
   name: "Francesco Alessandro Pinto"
   role: "Researcher - Software Engineering"
   affiliation: "University of Salerno"
-  avatar: "/assets/img/profile.svg"   # sostituisci con /assets/img/profile.jpg
+  avatar: "/assets/img/profile.jpeg"   # sostituisci con /assets/img/profile.jpg
   cv: "/assets/files/cv.pdf"          # sostituisci il file con il tuo CV; cancella la riga per nascondere il pulsante
 
 # ---------- Icone social (in ordine di visualizzazione) ----------
